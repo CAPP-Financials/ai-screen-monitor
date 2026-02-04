@@ -24,7 +24,7 @@ You now have **TWO complete, production-ready AI screen monitoring systems**:
 
 ```powershell
 # 1. Navigate to project
-cd "C:\Users\193pu\Downloads\10_Business_Projects\claude-screen_monitor"
+cd "C:\Users\193pu\Downloads\claude-screen_monitor"
 
 # 2. Set API key (get free key from: https://makersuite.google.com/app/apikey)
 $env:GOOGLE_API_KEY="your-google-key-here"
@@ -39,7 +39,7 @@ $env:GOOGLE_API_KEY="your-google-key-here"
 
 ```powershell
 # 1. Navigate to project
-cd "C:\Users\193pu\Downloads\10_Business_Projects\claude-screen_monitor"
+cd "C:\Users\193pu\Downloads\claude-screen_monitor"
 
 # 2. Set API key
 $env:ANTHROPIC_API_KEY="sk-ant-your-key-here"
